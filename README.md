@@ -5,6 +5,18 @@ This project has 2 main parts:
 - [Part 1](#part-1-pulse-rate-algorithm-overview) - Develop a **Pulse Rate Algorithm** on the given training data. Then **Test Your Algorithm** and see that it has met the success criteria.
 - [Part 2](#part-2-clinical-application-overview) - Apply the Pulse Rate Algorithm on a **Clinical Application** and compute more clinically meaningful features and discover healthcare trends.
 
+Both parts are complete: see `part_1/pulse_rate_starter.ipynb` and `part_2/clinical_app_starter.ipynb` for the implemented algorithm, analysis, and write-ups.
+
+### Datasets
+
+Per this project's own submission guidance ("this folder should be removed when submitting for reviewers"), the `datasets/` folders under `part_1/` and `part_2/` are not tracked in this repository (see `.gitignore`). To run the notebooks yourself, copy the data from the original project starter repo:
+
+```
+git clone https://github.com/udacity/nd320-c4-wearable-data-project-starter
+cp -r nd320-c4-wearable-data-project-starter/part_1/datasets part_1/datasets
+cp -r nd320-c4-wearable-data-project-starter/part_2/datasets part_2/datasets
+```
+
 Let's start with some background.
 
 -----

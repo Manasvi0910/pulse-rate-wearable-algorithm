@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+
+# Per the project's own submission guidance, dataset folders are kept
+# locally but not pushed to the public repo. See README.md for how to
+# repopulate them.
+part_1/datasets/
+part_2/datasets/

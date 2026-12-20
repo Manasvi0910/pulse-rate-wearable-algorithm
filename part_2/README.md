@@ -15,6 +15,8 @@ The data from this project comes from the [Cardiac Arrythmia Suppression Trial (
 1. **CAST RR Interval Sub-Study Database Citation** - Stein PK, Domitrovich PP, Kleiger RE, Schechtman KB, Rottman JN. Clinical and demographic determinants of heart rate variability in patients post myocardial infarction: insights from the Cardiac Arrhythmia Suppression Trial (CAST). Clin Cardiol 23(3):187-94; 2000 (Mar)
 2. **Physionet Citation** - Goldberger AL, Amaral LAN, Glass L, Hausdorff JM, Ivanov PCh, Mark RG, Mietus JE, Moody GB, Peng C-K, Stanley HE. PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals (2003). Circulation. 101(23):e215-e220.
 
+> **Note:** `datasets/` is not tracked in this repository (removed per the submission guidance below). See the [root README](../README.md#datasets) for how to repopulate it locally.
+
 ### Folder Contents
 
 #### Starter

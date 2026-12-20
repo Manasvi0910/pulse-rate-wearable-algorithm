@@ -24,6 +24,8 @@ Note that the unit test will call `AggregateErrorMetric` on the output of your `
 ### Dataset
 You will be using the Troika<sup>1</sup> dataset to build your algorithm. Find the dataset under datasets/troika/training_data. The README in that folder will tell you how to interpret the data. The starter code contains a function to help load these files.
 
+> **Note:** `datasets/` is not tracked in this repository (removed per the submission guidance below). See the [root README](../README.md#datasets) for how to repopulate it locally.
+
 1. **Troika** - Zhilin Zhang, Zhouyue Pi, Benyuan Liu, ‘‘TROIKA: A General Framework for Heart Rate Monitoring Using Wrist-Type Photoplethysmographic Signals During Intensive Physical Exercise,’’IEEE Trans. on Biomedical Engineering, vol. 62, no. 2, pp. 522-531, February 2015. Link
 
 ### Getting Started
